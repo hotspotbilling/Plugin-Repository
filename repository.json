@@ -3,33 +3,33 @@
     {
       "id": "routely",
       "name": "Routely | SMS, WhatsApp and VPN",
-      "description": "VPN tunnels, SMS and WhatsApp for PHPNuxBill from one Routely account. Use your own Android phones or gateway, or link WhatsApp devices.",
+      "description": "VPN tunnels, SMS and WhatsApp for PHPNuxBill from one Routely account. Use your own Android phones or gateway, or link WhatsApp devices. Works with only Ultimate Version 2026.11.7 and above",
       "ispaid": false,
       "author": "Focuslinkstech",
       "url": "https://routely.focuslinkstech.com.ng/",
       "zip": "https://routely-api.focuslinkstech.com.ng/v1/plugin/releases/routely-latest.zip",
-      "last_update": "2026-11-18"
-    },
-	  {
-        "id": "datausage",
-        "name": "Data Usage",
-        "description": "Real-time PPPoE/Hotspot session tracking, live traffic monitoring, and MikroTik webhook collector for PHPNuxBill.",
-        "ispaid": false,
-        "author": "Mahmud",
-        "url": "https://t.me/mhmd_3010",
-        "github": "https://github.com/mhmd3010/datausage",
-        "last_update": "2026-11-27"
+      "last_update": "2026-12-05"
     },
     {
-			"id": "phpnuxbill-plugin",
-			"name": "Mikrodius | Cloud RADIUS",
-			"description": "FreeRADIUS Cloud Alternative: Mikrodius runs the RADIUS server and the router tunnels for you. Pay as you go, no user limits, no NAS limit. New accounts get Rp1.000.000 free credit for 30 days.",
-			"ispaid": false,
-			"author": "Mikrodius",
-			"url": "https://console.mikrodius.com/developer?new=key&name=PHPNuxBill&ref=phpnuxbill",
-			"github": "https://github.com/mikrodius/phpnuxbill-plugin",
-			"last_update": "2026-11-18"
-		},
+      "id": "datausage",
+      "name": "Data Usage",
+      "description": "Real-time PPPoE/Hotspot session tracking, live traffic monitoring, and MikroTik webhook collector for PHPNuxBill.",
+      "ispaid": false,
+      "author": "Mahmud",
+      "url": "https://t.me/mhmd_3010",
+      "github": "https://github.com/mhmd3010/datausage",
+      "last_update": "2026-11-27"
+    },
+    {
+      "id": "phpnuxbill-plugin",
+      "name": "Mikrodius | Cloud RADIUS",
+      "description": "FreeRADIUS Cloud Alternative: Mikrodius runs the RADIUS server and the router tunnels for you. Pay as you go, no user limits, no NAS limit. New accounts get Rp1.000.000 free credit for 30 days.",
+      "ispaid": false,
+      "author": "Mikrodius",
+      "url": "https://console.mikrodius.com/developer?new=key&name=PHPNuxBill&ref=phpnuxbill",
+      "github": "https://github.com/mikrodius/phpnuxbill-plugin",
+      "last_update": "2026-11-18"
+    },
     {
       "id": "QuickHotspot",
       "name": "QuickHotspot | Paid Plugin",
@@ -603,6 +603,19 @@
       "url": "https://github.com/gerandonk/Mikrotik-StaticIP",
       "github": "https://github.com/gerandonk/Mikrotik-StaticIP",
       "last_update": "2024-10-25"
+    }
+  ],
+  "themes": [
+    {
+      "id": "horizon",
+      "name": "Horizon",
+      "description": "Modern Bootstrap 5 Admin Theme for PHPNuxBill with Dark Mode, Dynamic & Classic Dashboards, Marketplace UI, and Scoped Plugin Compatibility.",
+      "ispaid": true,
+      "author": "Mahmud",
+      "url": "https://t.me/mhmd_3010",
+      "github": "https://github.com/mhmd3010/horizon",
+      "youtube": "https://youtube.com/shorts/4_IU_TQ3BTY?si=LL1WFOD-1mf36hwW",
+      "last_update": "2026-11-26"
     }
   ]
 }
