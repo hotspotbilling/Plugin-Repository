@@ -443,6 +443,16 @@
       "last_update": "2023-03-12"
     },
     {
+      "id": "phpnuxbill-paymenku",
+      "name": "Paymenku",
+      "description": "Paymenku payment gateway for Indonesia: QRIS, Virtual Account, e-wallet and retail stores. Channels load from your merchant account, signed webhook activation, sandbox supported.",
+      "ispaid": false,
+      "author": "Paymenku",
+      "url": "https://paymenku.com",
+      "github": "https://github.com/paymenku/phpnuxbill-paymenku",
+      "last_update": "2026-12-06"
+    },
+    {
       "id": "umspay-payment-gateway",
       "name": "umspay",
       "description": "UMS Pay is Payment Gateway for Kenya",
