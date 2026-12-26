@@ -3,10 +3,11 @@
     {
       "id": "routely",
       "name": "Routely | SMS, WhatsApp and VPN",
-      "description": "VPN tunnels, SMS and WhatsApp for PHPNuxBill from one Routely account. Use your own Android phones or gateway, or link WhatsApp devices. Works with only Ultimate Version 2026.11.7 and above",
+      "description": "VPN tunnels, SMS and WhatsApp for PHPNuxBill from one Routely account. Use your own Android phones or gateway, or link WhatsApp devices. Works with only Ultimate Version 2026.11.7 and above, Legacy Version please click source button to download to your device and then upload.",
       "ispaid": false,
       "author": "Focuslinkstech",
       "url": "https://routely.focuslinkstech.com.ng/",
+      "github": "https://routely.focuslinkstech.com.ng/downloads/routely-plugin-legacy.zip",
       "zip": "https://routely-api.focuslinkstech.com.ng/v1/plugin/releases/routely-latest.zip",
       "last_update": "2026-12-05"
     },
