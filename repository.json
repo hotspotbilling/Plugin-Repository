@@ -631,14 +631,15 @@
    {
       "id": "phpnuxbill-nuxluma",
       "name": "NuxLuma",
-      "description": "Free community theme for PHPNuxBill with responsive admin and customer interfaces, light and dark modes, and a modern dashboard built with Tabler. Tested on PHPNuxBill 2025.10.25 (Legacy); Ultimate compatibility has not yet been verified.",
+      "description": "Free community theme for PHPNuxBill, built with Tabler. Ultimate 2027.1.1+ uses the v2.0.7 ZIP installer; Legacy 2025.10.25 uses the v1.0.0 release or master branch. Responsive admin and customer UI, classic and dynamic dashboards, and light/dark modes.",
       "ispaid": false,
       "author": "riadag2207",
-      "url": "https://github.com/riadag2207/phpnuxbill-nuxluma/releases/tag/v1.0.0",
+      "url": "https://github.com/riadag2207/phpnuxbill-nuxluma/releases/tag/v2.0.7",
       "github": "https://github.com/riadag2207/phpnuxbill-nuxluma",
-      "zip": "https://github.com/riadag2207/phpnuxbill-nuxluma/releases/download/v1.0.0/NuxLuma-1.0.0-Installer.zip",
-      "sha256": "bd68e5d28768854119a9d5a7ac7b65eb894ed3f4e0dfc2c4532a671b9009f92c",
-      "last_update": "2026-12-30"
+      "zip": "https://github.com/riadag2207/phpnuxbill-nuxluma/releases/download/v2.0.7/NuxLuma-2.0.7-Ultimate-Installer.zip",
+      "sha256": "0d99c3e5b79327b9e4b9907c6d06a5e69d72c1d7f1c3528fae77930c3df44624",
+      "last_update": "2026-12-30",
+      "version": "2.0.7"
     }
   ]
 }
