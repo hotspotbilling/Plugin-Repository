@@ -627,6 +627,18 @@
       "github": "https://github.com/mhmd3010/horizon",
       "youtube": "https://youtube.com/shorts/4_IU_TQ3BTY?si=LL1WFOD-1mf36hwW",
       "last_update": "2026-11-26"
+    },
+   {
+      "id": "phpnuxbill-nuxluma",
+      "name": "NuxLuma",
+      "description": "Free community theme for PHPNuxBill with responsive admin and customer interfaces, light and dark modes, and a modern dashboard built with Tabler. Tested on PHPNuxBill 2025.10.25 (Legacy); Ultimate compatibility has not yet been verified.",
+      "ispaid": false,
+      "author": "riadag2207",
+      "url": "https://github.com/riadag2207/phpnuxbill-nuxluma/releases/tag/v1.0.0",
+      "github": "https://github.com/riadag2207/phpnuxbill-nuxluma",
+      "zip": "https://github.com/riadag2207/phpnuxbill-nuxluma/releases/download/v1.0.0/NuxLuma-1.0.0-Installer.zip",
+      "sha256": "bd68e5d28768854119a9d5a7ac7b65eb894ed3f4e0dfc2c4532a671b9009f92c",
+      "last_update": "2026-12-30"
     }
   ]
 }
