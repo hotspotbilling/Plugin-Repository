@@ -640,6 +640,19 @@
       "sha256": "0d99c3e5b79327b9e4b9907c6d06a5e69d72c1d7f1c3528fae77930c3df44624",
       "last_update": "2026-12-30",
       "version": "2.0.7"
+    },
+    {
+      "id": "phpnuxbill-hpn-one",
+      "name": "HPN One",
+      "description": "Free community theme for PHPNuxBill Ultimate 2027.1.1+. Clean, responsive admin and customer workspace, light and forest dark modes, Dynamic and Classic dashboards, and native billing controls. Ultimate only.",
+      "ispaid": false,
+      "author": "riadag2207",
+      "url": "https://github.com/riadag2207/phpnuxbill-hpn-one/releases/tag/v1.7.6",
+      "github": "https://github.com/riadag2207/phpnuxbill-hpn-one",
+      "zip": "https://github.com/riadag2207/phpnuxbill-hpn-one/releases/download/v1.7.6/HPN-One-1.7.6-Ultimate-Installer.zip",
+      "sha256": "e50734146138c338a93b6e354777bed4ccca2321d390bbd1fd07af894b11dcfd",
+      "last_update": "2026-12-31",
+      "version": "1.7.6"
     }
   ]
 }
