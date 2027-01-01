@@ -647,12 +647,12 @@
       "description": "Free community theme for PHPNuxBill Ultimate 2027.1.1+. Clean, responsive admin and customer workspace, light and forest dark modes, Dynamic and Classic dashboards, and native billing controls. Ultimate only.",
       "ispaid": false,
       "author": "riadag2207",
-      "url": "https://github.com/riadag2207/phpnuxbill-hpn-one/releases/tag/v1.7.6",
+      "url": "https://github.com/riadag2207/phpnuxbill-hpn-one/releases/tag/v1.7.8",
       "github": "https://github.com/riadag2207/phpnuxbill-hpn-one",
-      "zip": "https://github.com/riadag2207/phpnuxbill-hpn-one/releases/download/v1.7.6/HPN-One-1.7.6-Ultimate-Installer.zip",
-      "sha256": "e50734146138c338a93b6e354777bed4ccca2321d390bbd1fd07af894b11dcfd",
-      "last_update": "2026-12-31",
-      "version": "1.7.6"
+      "zip": "https://github.com/riadag2207/phpnuxbill-hpn-one/releases/download/v1.7.8/HPN-One-1.7.8-Ultimate-Installer.zip",
+      "sha256": "f4811e579f203560ca56b22458fcdac3cb686a9212ecbb0a8c367fa4a1e3644e",
+      "last_update": "2027-01-01",
+      "version": "1.7.8"
     }
   ]
 }
