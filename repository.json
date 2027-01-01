@@ -627,6 +627,32 @@
       "github": "https://github.com/mhmd3010/horizon",
       "youtube": "https://youtube.com/shorts/4_IU_TQ3BTY?si=LL1WFOD-1mf36hwW",
       "last_update": "2026-11-26"
+    },
+   {
+      "id": "phpnuxbill-nuxluma",
+      "name": "NuxLuma",
+      "description": "Free Tabler-based community theme for PHPNuxBill. Ultimate 2027.1.1+ uses the v2.0.8 ZIP (PHP 8.2+); Legacy 2025.10.25 uses v1.0.0 or master. Responsive admin UI, Classic/Dynamic dashboards, native-style Customer Web App with raised Buy navigation, existing More menu and blue light/dark modes.",
+      "ispaid": false,
+      "author": "riadag2207",
+      "url": "https://github.com/riadag2207/phpnuxbill-nuxluma/releases/tag/v2.0.8",
+      "github": "https://github.com/riadag2207/phpnuxbill-nuxluma",
+      "zip": "https://github.com/riadag2207/phpnuxbill-nuxluma/releases/download/v2.0.8/NuxLuma-2.0.8-Ultimate-Installer.zip",
+      "sha256": "f5a1db8b6a041651429d40dc7acaf837c44d51deef745ce23a7dc849c29286cb",
+      "last_update": "2027-01-01",
+      "version": "2.0.8"
+    },
+    {
+      "id": "phpnuxbill-hpn-one",
+      "name": "HPN One",
+      "description": "Free independent community theme for PHPNuxBill Ultimate 2027.1.1+ (PHP 8.2+). Warm-paper light and forest dark modes, responsive admin workspace and native Classic/Dynamic dashboards, Customer Web App with raised Buy navigation, compact plan/account/voucher cards, native billing and responsive public invoices. Source, README, installation, screenshots and changelog are on GitHub. Ultimate only.",
+      "ispaid": false,
+      "author": "riadag2207",
+      "url": "https://github.com/riadag2207/phpnuxbill-hpn-one/releases/tag/v1.7.9",
+      "github": "https://github.com/riadag2207/phpnuxbill-hpn-one",
+      "zip": "https://github.com/riadag2207/phpnuxbill-hpn-one/releases/download/v1.7.9/HPN-One-1.7.9-Ultimate-Installer.zip",
+      "sha256": "4980038abf3785939c2b3bc83e80a33b1edb06709f8914e34aa9072c7b4bff31",
+      "last_update": "2027-01-01",
+      "version": "1.7.9"
     }
   ]
 }
